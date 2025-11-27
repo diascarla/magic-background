@@ -14,7 +14,7 @@ O "Fundo Mágico" é uma aplicação web que utiliza o poder da Inteligência Ar
 
 Veja o "Fundo Mágico" em ação!
 
-![Demonstração do Fundo Mágico](./src/images/)
+![Demonstração do Fundo Mágico](./src/images/animação.gif)
 
 > **Dica**: Para gravar a tela em formato GIF, você pode usar ferramentas gratuitas como [ScreenToGif](https://www.screentogif.com/) (Windows) ou [Kap](https://getkap.co/) (macOS).
 
